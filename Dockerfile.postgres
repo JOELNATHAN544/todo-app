@@ -1,0 +1,12 @@
+FROM postgres:15
+
+# Set environment variables
+ENV POSTGRES_DB=todo_db
+ENV POSTGRES_USER=todo_user
+ENV POSTGRES_PASSWORD=todo_password
+
+# Expose the PostgreSQL port
+EXPOSE 5432
+
+# The default postgres image will automatically create the database
+# and user with the environment variables we set above 
